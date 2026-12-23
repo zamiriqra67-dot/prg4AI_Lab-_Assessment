@@ -1,1 +1,22 @@
+# Air Quality Analysis
+## Project Overview
+This project analyzes air quality data using
+Python and Machine Learning.
+## Dataset
+Air Quality Data in India (2015-2020).
+File: city_day.csv
+
+## Technologies Used
+1- Python
+2- NumPy
+3- Pandas
+4- Matplotlib
+5- Seaborn
+6- Scikit-learn
+
+#Task performed
+1-Data caluculation
+2-Data manuplition
+3-Graphs
+
 
